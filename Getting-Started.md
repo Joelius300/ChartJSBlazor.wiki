@@ -2,7 +2,7 @@ Here's a few instructions to quickly get started with ChartJs.Blazor
 
 1. Create a new Blazor project: In the New Project Dialog choose Visual C# -> Cloud -> ASP.NET Core Web Application, give your project a nice name and in the dialog that pops up select any of the Blazor projects flavors. Let's say you went with the simplest one, without any backend project.
 
-2. Reference the ChartJsBlazor NuGet package. Here's the link: https://www.nuget.org/packages/ChartJsBlazor/ (Todo: Currently not available)
+2. Reference the ChartJsBlazor NuGet package. Here's the link: https://www.nuget.org/packages/ChartJs.Blazor.Fork/
 
 3. In you .razor file, add the following code:
 
