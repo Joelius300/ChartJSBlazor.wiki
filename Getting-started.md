@@ -1,8 +1,10 @@
-Here's a few instructions to quickly get started with ChartJs.Blazor
+You should read the [Chart.Js](https://www.chartjs.org/docs/latest/charts/) documentation to understand how each chart works in detail.
+
+However, here's a few instructions to quickly get started with ChartJs.Blazor:
 
 1. Create a new Blazor project: In the New Project Dialog choose Visual C# -> Cloud -> ASP.NET Core Web Application, give your project a nice name and in the dialog that pops up select any of the Blazor projects flavors. Let's say you went with the simplest one, without any backend project.
 
-2. Reference the ChartJsBlazor NuGet package. Here's the link: https://www.nuget.org/packages/ChartJs.Blazor.Fork/
+2. Reference the [ChartJsBlazor NuGet package](https://www.nuget.org/packages/ChartJs.Blazor.Fork/). 
 
 3. In you .razor file, add the following code:
 
@@ -13,18 +15,18 @@ Here's a few instructions to quickly get started with ChartJs.Blazor
 
 <h1>Pie Chart</h1>
 
-<ChartJsPieChart @ref="_pieChartJs" Config="@_config" Width="600" Height="300" />
+<ChartJsPieChart @ref="_pieChartJs" @ref:suppressed Config="@_config" Width="600" Height="300" />
 
 @code {
-private PieChartConfig _config;
+private PieConfig _config;
 private ChartJsPieChart _pieChartJs;
 
 protected override void OnInit()
 {
-    _config = new PieChartConfig
+    _config = new PieConfig
     {
         CanvasId = "myFirstPieChart",
-        Options = new PieChartOptions
+        Options = new PieOptions
         {
             Title = new OptionsTitle
             {
@@ -42,7 +44,7 @@ protected override void OnInit()
 
     _config.Data.Labels = new List<string> { "A", "B", "C", "D" };
 
-    var pieSet = new PieChartDataset
+    var pieSet = new PieDataset
     {
         BackgroundColor = new[] { "#ff6384", "#55ee84", "#4463ff", "#efefef" },
         Data = new List<int> { 4, 5, 6, 7 },                // this will be removed and shouldn't be possible
@@ -54,7 +56,7 @@ protected override void OnInit()
         BorderColor = "#ffffff",
     };
 
-    _config.Data.Datasets = new List<PieChartDataset>();    // this will be removed and shouldn't be possible
+    _config.Data.Datasets = new List<PieDataset>();    // this will be removed and shouldn't be possible
     _config.Data.Datasets.Add(pieSet);
 }
 }
@@ -83,5 +85,3 @@ or this code if you want the bundled version of `Chart.Js`, but without the loca
 * Hint: Say you want to add some Javascript handlers. Put your Javascript file in the `wwwroot` folder and reference the Javascript file in the `_Host.cshtml` file, like you did in step 4.
 
 * Hint: You can find examples for the different chart types [here](https://github.com/Joelius300/ChartJSBlazor/wiki/Chart-types).
-
-* **Pro Tip:** Read the [Chart.Js](https://www.chartjs.org/docs/latest/charts/) documentation to understand how each chart works.
