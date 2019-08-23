@@ -82,8 +82,6 @@ or this code if you want the bundled version of `Chart.Js`, but without the loca
 
 * Hint: Say you want to add some Javascript handlers. Put your Javascript file in the `wwwroot` folder and reference the Javascript file in the `_Host.cshtml` file, like you did in step 4.
 
-* Hint: Here's a super easy Bubble Chart sample: https://github.com/mariusmuntean/ChartJs.Blazor/tree/master/samples/Demo1/NuGet.Demo1 (Todo: Add correct link)
+* Hint: You can find examples for the different chart types [here](https://github.com/Joelius300/ChartJSBlazor/wiki/Chart-types).
 
-* **Pro Tip:** currently the chart might disappear if you navigate away from it and then come back. My remedy is to just call the chart's `Reload()` method in the page's `OnAfterRender()` method. A PR that fixes this permanently would make me very happy.
-
-* **Pro Tip 2:** Read the [Chart.Js](https://www.chartjs.org/docs/latest/charts/) documentation to understand how each chart works.
+* **Pro Tip:** Read the [Chart.Js](https://www.chartjs.org/docs/latest/charts/) documentation to understand how each chart works.
