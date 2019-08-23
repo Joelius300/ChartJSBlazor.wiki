@@ -1,1 +1,1 @@
-Todo: Add radar chart example
+Todo: Add radar chart example.
