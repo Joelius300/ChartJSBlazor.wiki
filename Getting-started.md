@@ -21,7 +21,7 @@ However, here's a few instructions to quickly get started with ChartJs.Blazor:
 private PieConfig config;
 private ChartJsPieChart pieChartJs;
 
-protected override void OnInit()
+protected override void OnInitialized()
 {
     config = new PieConfig
     {
