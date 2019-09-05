@@ -15,15 +15,15 @@ However, here's a few instructions to quickly get started with ChartJs.Blazor:
 
 <h1>Pie Chart</h1>
 
-<ChartJsPieChart @ref="_pieChartJs" @ref:suppressed Config="@_config" Width="600" Height="300" />
+<ChartJsPieChart @ref="_pieChartJs" Config="@_config" Width="600" Height="300" />
 
 @code {
-private PieConfig _config;
-private ChartJsPieChart _pieChartJs;
+private PieConfig config;
+private ChartJsPieChart pieChartJs;
 
 protected override void OnInit()
 {
-    _config = new PieConfig
+    config = new PieConfig
     {
         CanvasId = "myFirstPieChart",
         Options = new PieOptions
@@ -42,7 +42,7 @@ protected override void OnInit()
         }
     };
 
-    _config.Data.Labels = new List<string> { "A", "B", "C", "D" };
+    config.Data.Labels = new List<string> { "A", "B", "C", "D" };
 
     var pieSet = new PieDataset
     {
@@ -56,8 +56,8 @@ protected override void OnInit()
         BorderColor = "#ffffff",
     };
 
-    _config.Data.Datasets = new List<PieDataset>();    // this will be removed and shouldn't be possible
-    _config.Data.Datasets.Add(pieSet);
+    config.Data.Datasets = new List<PieDataset>();    // this will be removed and shouldn't be possible
+    config.Data.Datasets.Add(pieSet);
 }
 }
 ```
