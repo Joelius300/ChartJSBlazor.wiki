@@ -15,7 +15,7 @@ However, here's a few instructions to quickly get started with ChartJs.Blazor:
 
 <h1>Pie Chart</h1>
 
-<ChartJsPieChart @ref="_pieChartJs" Config="@_config" Width="600" Height="300" />
+<ChartJsPieChart @ref="pieChartJs" Config="@config" Width="600" Height="300" />
 
 @code {
 private PieConfig config;
