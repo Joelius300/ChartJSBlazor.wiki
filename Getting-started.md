@@ -82,7 +82,9 @@ or this code if you want the bundled version of `Chart.Js`, but without the loca
 <link rel="stylesheet" href="_content/ChartJs.Blazor.Fork/ChartJsBlazor.css" />
 ```
 
-5. Make sure to include the Blazor `_framework`-stuff before including the library stuff. Otherwise, you will face the error: [Uncaught reference error: "Blazor is not defined at ChartJsInterop.js:5"](https://github.com/Joelius300/ChartJSBlazor/issues/94). Checkout the [Wiki](https://github.com/Joelius300/ChartJSBlazor/wiki/Known-issues#uncaught-reference-error-blazor-is-not-defined-at-chartjsinteropjs5) as well.
+**Disclaimer:**
+
+Make sure to include the Blazor `_framework`-stuff before including the library stuff. Otherwise, you will face the error: [Uncaught reference error: "Blazor is not defined at ChartJsInterop.js:5"](https://github.com/Joelius300/ChartJSBlazor/issues/94). Checkout the [Wiki](https://github.com/Joelius300/ChartJSBlazor/wiki/Known-issues#uncaught-reference-error-blazor-is-not-defined-at-chartjsinteropjs5) as well.
 
 6. Run the Blazor app and marvel at the beauty of ChartJsBlazor.
 
