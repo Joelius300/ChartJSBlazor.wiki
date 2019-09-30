@@ -16,4 +16,4 @@ This bug will be entirely fixed either in an update of json.net, (blazor) or whe
 
 * For client-side Blazor, this means that `_framework/blazor.webassembly.js` was included after `_content/ChartJs.Blazor.Fork/ChartJsInterop.js`.
 
-In both cases, you can fix this by including the corresponding `_framework`-stuff before anything else.
+In both cases, you can fix this by including the corresponding `_framework`-stuff before the `ChartJs.Blazor`-stuff.
