@@ -10,6 +10,8 @@ This bug will be entirely fixed either in an update of json.net, (blazor) or whe
 
 [This error](https://github.com/Joelius300/ChartJSBlazor/issues/94) will occur if you include the JavaScript from our library before including the JavaScript for Blazor itself.
 
-For server-side Blazor, this means that `_framework/blazor.server.js` was included after `_content/ChartJs.Blazor.Fork/ChartJsInterop.js`.
+* For server-side Blazor, this means that `_framework/blazor.server.js` was included after `_content/ChartJs.Blazor.Fork/ChartJsInterop.js`.
 
-If that's the case in your project, try including the `_framework`-stuff before anything else.
+* For client-side Blazor, this means that `_framework/blazor.webassembly.js` was included after `_content/ChartJs.Blazor.Fork/ChartJsInterop.js`.
+
+In both cases, include the corresponding `_framework`-stuff before anything else.
