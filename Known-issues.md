@@ -1,5 +1,7 @@
 # MissingMethodException when using client-side blazor
 
+> WASM: ﻿Error while setting up chart: Constructor on type 'System.ComponentModel.ReferenceConverter' not found.
+
 Currently there seems to be a serialization issue for client-side projects. It's related to [this bug](https://github.com/JamesNK/Newtonsoft.Json/issues/2020) from json.net.
 
 A workaround for this can be found under [this comment](https://github.com/Joelius300/ChartJSBlazor/issues/18#issuecomment-518124153).
